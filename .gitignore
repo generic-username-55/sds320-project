@@ -1,0 +1,35 @@
+# Data
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
+presentation/*
+
+
+# Common data file types
+*.tif
+*.tiff
+*.aux.xml
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.geojson
+*.nc
+*.npy
+*.pt
+*.pth
+*.zip
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local environments
+.venv/
+.env
+
+# System files
+.DS_Store
+Thumbs.db

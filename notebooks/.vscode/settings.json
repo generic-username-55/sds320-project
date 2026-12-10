@@ -1,0 +1,6 @@
+{
+    "jupyter.allowUnauthorizedRemoteConnection": true,
+    "github.copilot.chat.anthropic.tools.websearch.blockedDomains": [
+        ""
+    ]
+}
