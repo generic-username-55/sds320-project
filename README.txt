@@ -13,8 +13,10 @@ Data sources:
 -> accessed through Planetary Computer (no account needed)
 
 
-Requirements: Python 3.14 and the packages listed in the environment.yml
+Requirements: Python 3.14 and the packages listed in the environment.yaml
 
-Execution Order: If the environment requirements are met, the folder structure is the same as on GitHub and the raw data is saved in the corresponding folder, the "main.ipynb" that is located in the "notebooks" folder can be run directly.
+Execution Order: If the environment requirements are met and the access to Google Eath Engine is provided, the Jupyter Notebooks in the folder "notebooks" can be run in order of the numbers at the start of the file names. 
+After running the notebook 02_data_preprocessing.ipynb and before running 03_data_tiling.ipynb, the preprocessed S2 and landcover maps need to be manually copied into the folders \data\training\untiled (years 2020 - 2024), \data\validation (year 2025) and \data\test (year 2026) into their according subfolders.
+The file 04_training.ipynb takes a long time to run and can be skipped, because the models are saved in the folder models.
 
 Author: Kilian Feller
